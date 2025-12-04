@@ -48,7 +48,7 @@ module Sifting_top_controller(
         begin
             count <= 0;
             sifting_done <= 1;
-            sifted_key <= buffer[99:0];
+            sifted_key <= buffer[100:1];
         end
     end
    endmodule
